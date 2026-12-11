@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Data+Science+Student+at+UNESA+(State+University+of+Surabaya);AI%2C+Deep+Learning%2C+Computer+Vision+%26+NLP;Quantitative+Finance+%26+Time-Series+Modeling;Spatial%2C+Satellite+%26+Drone+Systems;Business+Intelligence+%26+Workflow+Automation;CachyOS+Linux+Ricer+%F0%9F%90%A7" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Data+Science+Student+at+UNESA+(State+University+of+Surabaya);AI%2C+Deep+Learning%2C+Computer+Vision+%26+NLP;Quantitative+Finance+%26+Time-Series+Modeling;Spatial%2C+Satellite+%26+Drone+Systems;Business+Intelligence+%26+Workflow+Automation" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -22,6 +22,10 @@
   </a>
   <img src="https://komarev.com/ghpvc/?username=rafaelhartono8&label=Views&color=38bdf8&style=for-the-badge" alt="Visitor Count"/>
 </p>
+
+> 🎯 **Looking for Internships (Starting January 2027)**  
+> Open to roles in **Data / BI Analytics**, **Machine Learning / AI Engineering**, **Quantitative & Time-Series Modeling**, and **Workflow / ERP Automation** *(Python • SQL • ETL)*.  
+> 📍 **Indonesia (WFO/Hybrid) • Worldwide (Remote)**
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="80%" alt="Divider">
@@ -83,6 +87,10 @@
 <div align="center">
   <img src="https://ghchart.rshah.org/38bdf8/rafaelhartono8" width="90%" alt="Rafael's Contribution Chart" />
 </div>
+
+<p align="center">
+  <sub>🐧 Daily driver: CachyOS Linux</sub>
+</p>
 
 <div align="center">
   <br />
