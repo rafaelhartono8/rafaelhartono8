@@ -9,10 +9,9 @@
 <p align="center">
   <em>"Nothing is Instant and Instant is Nothing"</em>
 </p>
-
 <p align="center">
-  <a href="https://github.com/rafaelhartono8">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge"/>
+  <a href="https://drive.google.com/file/d/1pE1ziMTEQKm_3AXBt28XLBOp2YnqQKi4/view?usp=sharing" target="_blank">
+  <img src="https://img.shields.io/badge/Resume_/_CV-10B981?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume Badge"/>
   </a>
   <a href="https://www.linkedin.com/in/rafaelhartono8">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
