@@ -24,7 +24,7 @@
 
 > 🎯 **Looking for Internships (Starting January 2027)**  
 > Open to roles in **Data / BI Analytics**, **Machine Learning / AI Engineering**, **Quantitative & Time-Series Modeling**, and **Workflow / ERP Automation** *(Python • SQL • ETL)*.  
-> 📍 **Indonesia (WFO/Hybrid) • Worldwide (Remote)**
+> 📍 **Open to Relocation (Indonesia & Global) • Remote Worldwide**
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="80%" alt="Divider">
