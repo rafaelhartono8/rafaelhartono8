@@ -17,7 +17,7 @@
   <a href="https://www.linkedin.com/in/rafaelhartono8">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rafaelhartono88@gmail.com&su=Internship+Opportunity+(Jan+2027)+-+Data,+AI,+Quant,+Automation" target="_blank">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rafaelhartono88@gmail.com&su=Internship+Opportunity+(Jan+2027)+-+Data/AI/Quant/Automation" target="_blank">
   <img src="https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=0d1117" alt="Email Badge"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=rafaelhartono8&label=Views&color=38bdf8&style=for-the-badge" alt="Visitor Count"/>
