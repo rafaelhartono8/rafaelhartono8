@@ -14,10 +14,10 @@
   <a href="https://github.com/rafaelhartono8">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge"/>
   </a>
-  <a href="https://www.linkedin.com/in/rafaelhuang88">
+  <a href="https://www.linkedin.com/in/rafaelhartono8">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
-  <a href="mailto:rafaelhartono88@gmail.com@mhs.unesa.ac.id">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rafaelhartono88@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=0d1117" alt="Email Badge"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=rafaelhartono8&label=Views&color=38bdf8&style=for-the-badge" alt="Visitor Count"/>
