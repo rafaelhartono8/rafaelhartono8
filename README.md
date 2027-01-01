@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1pE1ziMTEQKm_3AXBt28XLBOp2YnqQKi4/view?usp=sharing" target="_blank">
+  <a href="https://drive.google.com/file/d/1LiFRKEP63pDs7HZ-B2ppl9oSaekbbK69/view?usp=sharing" target="_blank">
     <img src="https://img.shields.io/badge/MY_CV_/_RESUME-10B981?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume Badge"/>
   </a>
   <a href="https://id.jobstreet.com/profiles/rafael-hartono-2n0c6jkfln" target="_blank">
