@@ -27,7 +27,7 @@
 </p>
 
 
-> 🎯 **Looking for Internships (Starting January 2027)**  
+> 🎯 **Looking for Internships (Available)**  
 > Open to roles in **Data / BI Analytics**, **Machine Learning / AI Engineering**, **Quantitative & Time-Series Modeling**, and **Workflow / ERP Automation** *(Python • SQL • ETL)*.  
 > 📍 **Open to Relocation (Indonesia & Global) • Remote Worldwide**
 
